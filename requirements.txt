@@ -1,0 +1,18 @@
+# ─────────────────────────────────────────────────────────
+#  Financial Advisor AI – Dependencias
+# ─────────────────────────────────────────────────────────
+
+# Core
+streamlit>=1.35.0
+pandas>=2.0.0
+numpy>=1.26.0
+
+# Visualización
+plotly>=5.20.0
+matplotlib>=3.8.0
+
+# Exportación
+openpyxl>=3.1.0
+
+# Motor de IA (opcional, requerido para análisis con Claude)
+anthropic>=0.29.0
